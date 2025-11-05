@@ -1,0 +1,23 @@
+---
+# Scroll Fee Analysis Configuration
+
+# Ethereum mainnet RPC URL (must support beacon API at /eth/v1/beacon/*)
+mainnet_url: "https://neat-summer-asphalt.quiknode.pro/be708bf53b28db5a70a666c78973abd439d07071"
+
+# Scroll L2 RPC URL
+scroll_url: "https://scroll-mainnet.g.alchemy.com/v2/uy86nxr_Q199zXyye5UWTyhH8iTD2TCJ"
+
+# ETH price in USD (update manually or integrate with price oracle)
+eth_price: "3700"
+
+# Number of batches to analyze (default: 1000, approximately 3 days)
+batch_n: "12"
+
+# Block width for event scanning (default: 5)
+width: "5"
+
+# Analysis interval in seconds (default: 3600 = 1 hour)
+interval: "3600"
+
+# Prometheus HTTP server port
+port: "8000"

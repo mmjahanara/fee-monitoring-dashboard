@@ -1,0 +1,9 @@
+pyyaml
+prometheus_client
+requests
+web3>=7.0.0
+rlp
+numpy
+pandas
+zstandard
+tqdm
